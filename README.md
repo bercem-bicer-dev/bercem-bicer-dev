@@ -99,6 +99,7 @@ Yeni projelere, staj fırsatlarına, iş birliklerine ve profesyonel bağlantıl
 
 - 📍 Türkiye
 - 💻 **GitHub:** [bercem-bicer-dev](https://github.com/bercem-bicer-dev)
+- - 💼 **LinkedIn:** [linkedin.com/in/berçem-biçer](https://www.linkedin.com/in/ber%C3%A7em-bi%C3%A7er/)
 
 ---
 
